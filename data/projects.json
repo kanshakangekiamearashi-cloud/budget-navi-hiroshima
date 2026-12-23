@@ -1,446 +1,1577 @@
 [
  {
   "id": "P001",
-  "kan": "民生費",
-  "kou": "児童福祉費",
-  "name": "子ども・子育て支援事業",
-  "amount": 2100000,
-  "page": 54,
-  "prev_budget": 1950000,
-  "prev_kessan": 1920000,
-  "prev_page": 42,
-  "isSample": true
+  "kan": "議会費",
+  "kou": "議会費",
+  "name": "国際交流",
+  "amount": 3416,
+  "page": 2,
+  "prev_budget": null
  },
  {
   "id": "P002",
-  "kan": "公債費",
-  "kou": "公債費",
-  "name": "市債元金償還金",
-  "amount": 2100000,
-  "page": 142,
-  "prev_budget": 2140000,
-  "prev_kessan": 2140000,
-  "prev_page": 120,
-  "isSample": true
+  "kan": "議会費",
+  "kou": "議会費",
+  "name": "海外視察",
+  "amount": 5600,
+  "page": 2,
+  "prev_budget": null
  },
  {
   "id": "P003",
-  "kan": "民生費",
-  "kou": "社会福祉費",
-  "name": "障害者総合支援給付事業",
-  "amount": 1850000,
-  "page": 40,
-  "prev_budget": 1780000,
-  "prev_kessan": 1810000,
-  "prev_page": 30,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "総務管理費",
+  "name": "防災まちづくり事業",
+  "amount": 41653,
+  "page": 3,
+  "prev_budget": null
  },
  {
   "id": "P004",
-  "kan": "衛生費",
-  "kou": "清掃費",
-  "name": "ごみ収集運搬・清掃工場運営事業",
-  "amount": 1600000,
-  "page": 74,
-  "prev_budget": 1560000,
-  "prev_kessan": 1540000,
-  "prev_page": 60,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "総務管理費",
+  "name": "避難所機能・備蓄体制の強化",
+  "amount": 46801,
+  "page": 4,
+  "prev_budget": null
  },
  {
   "id": "P005",
-  "kan": "土木費",
-  "kou": "道路橋梁費",
-  "name": "道路維持補修・橋梁長寿命化事業",
-  "amount": 1450000,
-  "page": 98,
-  "prev_budget": 1380000,
-  "prev_kessan": 1320000,
-  "prev_page": 82,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "総務管理費",
+  "name": "地震被害想定の見直し",
+  "amount": 28600,
+  "page": 4,
+  "prev_budget": null
  },
  {
   "id": "P006",
-  "kan": "教育費",
-  "kou": "教育総務費",
-  "name": "中央小学校長寿命化改修事業",
-  "amount": 1450000,
-  "page": 120,
-  "prev_budget": 850000,
-  "prev_kessan": 830000,
-  "prev_page": 100,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "総務管理費",
+  "name": "北庁舎別館の廃止に伴う執務室等の配置の見直し",
+  "amount": 444809,
+  "page": 5,
+  "prev_budget": null
  },
  {
   "id": "P007",
-  "kan": "民生費",
-  "kou": "高齢福祉費",
-  "name": "介護保険特別会計繰出金",
-  "amount": 1400000,
-  "page": 47,
-  "prev_budget": 1360000,
-  "prev_kessan": 1340000,
-  "prev_page": 36,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "総務管理費",
+  "name": "ふるさと納税特産品等贈呈事業",
+  "amount": 494639,
+  "page": 5,
+  "prev_budget": null
  },
  {
   "id": "P008",
-  "kan": "民生費",
-  "kou": "児童福祉費",
-  "name": "児童手当給付事業",
-  "amount": 1200000,
-  "page": 56,
-  "prev_budget": 1180000,
-  "prev_kessan": 1175000,
-  "prev_page": 44,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "総務管理費",
+  "name": "企業版ふるさと納税の推進",
+  "amount": 16500,
+  "page": 5,
+  "prev_budget": null
  },
  {
   "id": "P009",
-  "kan": "民生費",
-  "kou": "生活保護費",
-  "name": "生活保護扶助費",
-  "amount": 1200000,
-  "page": 60,
-  "prev_budget": 1140000,
-  "prev_kessan": 1130000,
-  "prev_page": 48,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "総務管理費",
+  "name": "ＤＸの加速化",
+  "amount": 54469,
+  "page": 6,
+  "prev_budget": null
  },
  {
   "id": "P010",
   "kan": "総務費",
   "kou": "総務管理費",
-  "name": "一般管理費人件費",
-  "amount": 1150000,
-  "page": 18,
-  "prev_budget": 1100000,
-  "prev_kessan": 1085000,
-  "prev_page": 14,
-  "isSample": true
+  "name": "広島広域都市圏における連携・交流の推進",
+  "amount": 35019,
+  "page": 7,
+  "prev_budget": null
  },
  {
   "id": "P011",
-  "kan": "教育費",
-  "kou": "小学校費",
-  "name": "小学校運営・給食事業",
-  "amount": 1150000,
-  "page": 127,
-  "prev_budget": 1130000,
-  "prev_kessan": 1110000,
-  "prev_page": 106,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "総務管理費",
+  "name": "地域貢献人材を育成する大学・高校等への支援",
+  "amount": 7000,
+  "page": 7,
+  "prev_budget": null
  },
  {
   "id": "P012",
-  "kan": "民生費",
-  "kou": "高齢福祉費",
-  "name": "後期高齢者医療負担金・繰出金",
-  "amount": 1100000,
-  "page": 49,
-  "prev_budget": 1050000,
-  "prev_kessan": 1045000,
-  "prev_page": 38,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "総務管理費",
+  "name": "大学との連携による学生支援",
+  "amount": 30000,
+  "page": 8,
+  "prev_budget": null
  },
  {
   "id": "P013",
-  "kan": "衛生費",
-  "kou": "保健衛生費",
-  "name": "予防接種・健康診査事業",
-  "amount": 950000,
-  "page": 66,
-  "prev_budget": 920000,
-  "prev_kessan": 890000,
-  "prev_page": 54,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "総務管理費",
+  "name": "公務の魅力を発信する圏域内市町合同フェアの開催",
+  "amount": 2270,
+  "page": 8,
+  "prev_budget": null
  },
  {
   "id": "P014",
-  "kan": "土木費",
-  "kou": "都市計画費",
-  "name": "公共下水道事業会計繰出金",
-  "amount": 950000,
-  "page": 102,
-  "prev_budget": 920000,
-  "prev_kessan": 910000,
-  "prev_page": 85,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "総務管理費",
+  "name": "公共施設等総合管理計画の改定",
+  "amount": 500,
+  "page": 8,
+  "prev_budget": null
  },
  {
   "id": "P015",
-  "kan": "衛生費",
-  "kou": "保健衛生費",
-  "name": "脱炭素・再生可能エネルギー推進事業",
-  "amount": 850000,
-  "page": 69,
-  "prev_budget": 820000,
-  "prev_kessan": 510000,
-  "prev_page": 56,
-  "isSample": true
+  "kan": "土木費",
+  "kou": "公園墓園費",
+  "name": "比治山公園「平和の丘」に係る取組の推進",
+  "amount": 232180,
+  "page": 9,
+  "prev_budget": null
  },
  {
   "id": "P016",
-  "kan": "教育費",
-  "kou": "中学校費",
-  "name": "中学校運営・部活動支援事業",
-  "amount": 780000,
-  "page": 131,
-  "prev_budget": 770000,
-  "prev_kessan": 755000,
-  "prev_page": 110,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "世界平和国際交流費",
+  "name": "広島大学本部跡地における平和に関する「知の拠点」の整備",
+  "amount": 234476,
+  "page": 9,
+  "prev_budget": null
  },
  {
   "id": "P017",
-  "kan": "教育費",
-  "kou": "社会教育費",
-  "name": "図書館・公民館運営事業",
-  "amount": 770000,
-  "page": 135,
-  "prev_budget": 780000,
-  "prev_kessan": 760000,
-  "prev_page": 114,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "世界平和国際交流費",
+  "name": "ヒロシマ平和研究教育機構への負担金",
+  "amount": 4368,
+  "page": 10,
+  "prev_budget": null
  },
  {
   "id": "P018",
-  "kan": "民生費",
-  "kou": "社会福祉費",
-  "name": "国民健康保険特別会計繰出金",
-  "amount": 750000,
-  "page": 43,
-  "prev_budget": 740000,
-  "prev_kessan": 735000,
-  "prev_page": 32,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "総務管理費",
+  "name": "広島駅南口開発㈱及び広島地下街開発㈱の経営改革",
+  "amount": 105000,
+  "page": 10,
+  "prev_budget": null
  },
  {
   "id": "P019",
-  "kan": "商工費",
-  "kou": "商工費",
-  "name": "中小企業制度融資事業",
-  "amount": 750000,
-  "page": 90,
-  "prev_budget": 730000,
-  "prev_kessan": 720000,
-  "prev_page": 74,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "市民生活費",
+  "name": "中山間地域の活性化",
+  "amount": 59696,
+  "page": 11,
+  "prev_budget": null
  },
  {
   "id": "P020",
-  "kan": "消防費",
-  "kou": "消防費",
-  "name": "常備消防・消防団運営事業",
-  "amount": 720000,
-  "page": 114,
-  "prev_budget": 710000,
-  "prev_kessan": 705000,
-  "prev_page": 94,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "市民生活費",
+  "name": "似島の活性化",
+  "amount": 5200,
+  "page": 11,
+  "prev_budget": null
  },
  {
   "id": "P021",
   "kan": "総務費",
-  "kou": "総務管理費",
-  "name": "庁舎管理・DX推進事業",
-  "amount": 650000,
-  "page": 22,
-  "prev_budget": 580000,
-  "prev_kessan": 560000,
-  "prev_page": 16,
-  "isSample": true
+  "kou": "市民生活費",
+  "name": "戸山地域・湯来地域の活性化",
+  "amount": 1440,
+  "page": 12,
+  "prev_budget": null
  },
  {
   "id": "P022",
-  "kan": "教育費",
-  "kou": "教育総務費",
-  "name": "教育ICT・GIGAスクール推進事業",
-  "amount": 650000,
-  "page": 123,
-  "prev_budget": 620000,
-  "prev_kessan": 610000,
-  "prev_page": 102,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "市民生活費",
+  "name": "高陽地域・白木地域の活性化",
+  "amount": 4161,
+  "page": 12,
+  "prev_budget": null
  },
  {
   "id": "P023",
-  "kan": "土木費",
-  "kou": "都市計画費",
-  "name": "地域公共交通・公園整備事業",
-  "amount": 620000,
-  "page": 105,
-  "prev_budget": 580000,
-  "prev_kessan": 560000,
-  "prev_page": 88,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "市民生活費",
+  "name": "地域コミュニティの活性化の推進",
+  "amount": 675566,
+  "page": 13,
+  "prev_budget": null
  },
  {
   "id": "P024",
-  "kan": "商工費",
-  "kou": "商工費",
-  "name": "商店街活性化・観光振興事業",
-  "amount": 600000,
-  "page": 93,
-  "prev_budget": 570000,
-  "prev_kessan": 545000,
-  "prev_page": 76,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "市民生活費",
+  "name": "市民と区役所の協働まちづくりプログラム",
+  "amount": 144957,
+  "page": 15,
+  "prev_budget": null
  },
  {
   "id": "P025",
-  "kan": "農林水産業費",
-  "kou": "農業費",
-  "name": "農業振興・農地保全事業",
-  "amount": 540000,
-  "page": 82,
-  "prev_budget": 520000,
-  "prev_kessan": 505000,
-  "prev_page": 68,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "世界平和国際交流費",
+  "name": "核兵器廃絶を目指した取組の推進",
+  "amount": 46625,
+  "page": 19,
+  "prev_budget": null
  },
  {
   "id": "P026",
   "kan": "総務費",
-  "kou": "徴税費",
-  "name": "賦課徴収・税務システム事業",
-  "amount": 480000,
-  "page": 30,
-  "prev_budget": 480000,
-  "prev_kessan": 472000,
-  "prev_page": 22,
-  "isSample": true
+  "kou": "世界平和国際交流費",
+  "name": "平和意識の醸成",
+  "amount": 43494,
+  "page": 20,
+  "prev_budget": null
  },
  {
   "id": "P027",
   "kan": "総務費",
-  "kou": "総務管理費",
-  "name": "ふるさと納税推進事業",
-  "amount": 450000,
-  "page": 25,
-  "prev_budget": 420000,
-  "prev_kessan": 415000,
-  "prev_page": 18,
-  "isSample": true
+  "kou": "世界平和国際交流費",
+  "name": "被爆体験の継承・伝承",
+  "amount": 484842,
+  "page": 21,
+  "prev_budget": null
  },
  {
   "id": "P028",
   "kan": "総務費",
-  "kou": "戸籍住民基本台帳費",
-  "name": "戸籍・住民基本台帳管理事業",
-  "amount": 320000,
-  "page": 34,
-  "prev_budget": 320000,
-  "prev_kessan": 315000,
-  "prev_page": 24,
-  "isSample": true
+  "kou": "市民生活費",
+  "name": "犯罪や事故の起こりにくい安全なまちづくりの推進",
+  "amount": 14839,
+  "page": 24,
+  "prev_budget": null
  },
  {
   "id": "P029",
-  "kan": "土木費",
-  "kou": "住宅費",
-  "name": "市営住宅管理・改修事業",
-  "amount": 280000,
-  "page": 109,
-  "prev_budget": 270000,
-  "prev_kessan": 265000,
-  "prev_page": 90,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "市民生活費",
+  "name": "犯罪被害者等への支援",
+  "amount": 2082,
+  "page": 24,
+  "prev_budget": null
  },
  {
   "id": "P030",
-  "kan": "議会費",
-  "kou": "議会費",
-  "name": "議員報酬及び議会運営費",
-  "amount": 240000,
-  "page": 12,
-  "prev_budget": 235000,
-  "prev_kessan": 231000,
-  "prev_page": 10,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "市民生活費",
+  "name": "消費者施策の推進",
+  "amount": 1400,
+  "page": 25,
+  "prev_budget": null
  },
  {
   "id": "P031",
-  "kan": "消防費",
-  "kou": "消防費",
-  "name": "防災設備・避難所整備事業",
-  "amount": 230000,
-  "page": 116,
-  "prev_budget": 220000,
-  "prev_kessan": 212000,
-  "prev_page": 96,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "市民生活費",
+  "name": "市民のまちづくり活動の促進",
+  "amount": 50700,
+  "page": 25,
+  "prev_budget": null
  },
  {
   "id": "P032",
-  "kan": "農林水産業費",
-  "kou": "林業費",
-  "name": "森林環境整備事業",
-  "amount": 180000,
-  "page": 86,
-  "prev_budget": 180000,
-  "prev_kessan": 174000,
-  "prev_page": 70,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "市民生活費",
+  "name": "地域コミュニティ活動の振興",
+  "amount": 774517,
+  "page": 26,
+  "prev_budget": null
  },
  {
   "id": "P033",
   "kan": "総務費",
-  "kou": "総務管理費",
-  "name": "財政調整基金積立金",
-  "amount": 150000,
+  "kou": "市民生活費",
+  "name": "生涯学習施設整備",
+  "amount": 71000,
   "page": 27,
-  "prev_budget": 150000,
-  "prev_kessan": 150000,
-  "prev_page": 20,
-  "isSample": true
+  "prev_budget": null
  },
  {
   "id": "P034",
-  "kan": "公債費",
-  "kou": "公債費",
-  "name": "市債利子償還金",
-  "amount": 150000,
-  "page": 143,
-  "prev_budget": 160000,
-  "prev_kessan": 158000,
-  "prev_page": 121,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "市民生活費",
+  "name": "浅野文庫等施設整備",
+  "amount": 163182,
+  "page": 27,
+  "prev_budget": null
  },
  {
   "id": "P035",
-  "kan": "予備費",
-  "kou": "予備費",
-  "name": "予備費",
-  "amount": 100000,
-  "page": 145,
-  "prev_budget": 95000,
-  "prev_kessan": null,
-  "prev_page": null,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "市民生活費",
+  "name": "花と緑と音楽の広島づくりの推進",
+  "amount": 25411,
+  "page": 28,
+  "prev_budget": null
  },
  {
   "id": "P036",
-  "kan": "労働費",
-  "kou": "労働費",
-  "name": "勤労者支援・就労促進事業",
-  "amount": 80000,
-  "page": 79,
-  "prev_budget": 80000,
-  "prev_kessan": 76000,
-  "prev_page": 64,
-  "isSample": true
+  "kan": "総務費",
+  "kou": "市民生活費",
+  "name": "文化芸術の振興",
+  "amount": 349819,
+  "page": 29,
+  "prev_budget": null
  },
  {
   "id": "P037",
-  "kan": "災害復旧費",
-  "kou": "災害復旧費",
-  "name": "公共施設災害復旧事業",
+  "kan": "総務費",
+  "kou": "市民生活費",
+  "name": "広島城の魅力向上",
+  "amount": 4680477,
+  "page": 32,
+  "prev_budget": null
+ },
+ {
+  "id": "P038",
+  "kan": "総務費",
+  "kou": "市民生活費",
+  "name": "地域におけるスポーツ・レクリエーション活動の振興",
+  "amount": 133461,
+  "page": 33,
+  "prev_budget": null
+ },
+ {
+  "id": "P039",
+  "kan": "総務費",
+  "kou": "市民生活費",
+  "name": "フルマラソン大会の開催に向けた検討",
+  "amount": 4601,
+  "page": 35,
+  "prev_budget": null
+ },
+ {
+  "id": "P040",
+  "kan": "総務費",
+  "kou": "市民生活費",
+  "name": "スポーツ大会開催支援",
+  "amount": 48000,
+  "page": 35,
+  "prev_budget": null
+ },
+ {
+  "id": "P041",
+  "kan": "総務費",
+  "kou": "世界平和国際交流費",
+  "name": "多文化共生のまちづくりの推進",
+  "amount": 41138,
+  "page": 36,
+  "prev_budget": null
+ },
+ {
+  "id": "P042",
+  "kan": "総務費",
+  "kou": "市民生活費",
+  "name": "男女共同参画社会の形成",
+  "amount": 11181,
+  "page": 36,
+  "prev_budget": null
+ },
+ {
+  "id": "P043",
+  "kan": "総務費",
+  "kou": "世界平和国際交流費",
+  "name": "国際交流・国際協力の推進等",
+  "amount": 74012,
+  "page": 37,
+  "prev_budget": null
+ },
+ {
+  "id": "P044",
+  "kan": "衛生費",
+  "kou": "保健衛生費",
+  "name": "健康づくりの推進",
+  "amount": 364725,
+  "page": 39,
+  "prev_budget": null
+ },
+ {
+  "id": "P045",
+  "kan": "衛生費",
+  "kou": "保健衛生費",
+  "name": "広島市食育推進計画の改定",
+  "amount": 2868,
+  "page": 41,
+  "prev_budget": null
+ },
+ {
+  "id": "P046",
+  "kan": "衛生費",
+  "kou": "保健衛生費",
+  "name": "西風館火葬炉の増設",
+  "amount": 1809855,
+  "page": 41,
+  "prev_budget": null
+ },
+ {
+  "id": "P047",
+  "kan": "民生費",
+  "kou": "社会福祉費",
+  "name": "⑵介護サービス基盤の整備促進",
+  "amount": 534000,
+  "page": 46,
+  "prev_budget": null
+ },
+ {
+  "id": "P048",
+  "kan": "民生費",
+  "kou": "社会福祉費",
+  "name": "⑶介護人材の確保・育成",
+  "amount": 14242,
+  "page": 48,
+  "prev_budget": null
+ },
+ {
+  "id": "P049",
+  "kan": "民生費",
+  "kou": "社会福祉費",
+  "name": "⑷その他の認知症高齢者等に対する支援",
+  "amount": 9884,
+  "page": 49,
+  "prev_budget": null
+ },
+ {
+  "id": "P050",
+  "kan": "民生費",
+  "kou": "社会福祉費",
+  "name": "⑴施設サービス",
+  "amount": 168700,
+  "page": 50,
+  "prev_budget": null
+ },
+ {
+  "id": "P051",
+  "kan": "民生費",
+  "kou": "社会福祉費",
+  "name": "⑵総合的な就労支援",
+  "amount": 161721,
+  "page": 50,
+  "prev_budget": null
+ },
+ {
+  "id": "P052",
+  "kan": "民生費",
+  "kou": "社会福祉費",
+  "name": "⑶障害者自立支援",
+  "amount": 53033650,
+  "page": 51,
+  "prev_budget": null
+ },
+ {
+  "id": "P053",
+  "kan": "民生費",
+  "kou": "社会福祉費",
+  "name": "⑷障害福祉人材の確保・育成",
+  "amount": 27230,
+  "page": 53,
+  "prev_budget": null
+ },
+ {
+  "id": "P054",
+  "kan": "民生費",
+  "kou": "社会福祉費",
+  "name": "⑸意識啓発等",
+  "amount": 6340,
+  "page": 54,
+  "prev_budget": null
+ },
+ {
+  "id": "P055",
+  "kan": "衛生費",
+  "kou": "原爆被害対策費",
+  "name": "被爆者の実態に即した援護",
+  "amount": 21588122,
+  "page": 55,
+  "prev_budget": null
+ },
+ {
+  "id": "P056",
+  "kan": "衛生費",
+  "kou": "原爆被害対策費",
+  "name": "放射線被曝者医療国際協力推進",
+  "amount": 5466,
+  "page": 55,
+  "prev_budget": null
+ },
+ {
+  "id": "P057",
+  "kan": "民生費",
+  "kou": "社会福祉費",
+  "name": "包括的な支援体制の整備",
+  "amount": 49486,
+  "page": 56,
+  "prev_budget": null
+ },
+ {
+  "id": "P058",
+  "kan": "民生費",
+  "kou": "社会福祉費",
+  "name": "地域福祉団体への支援",
+  "amount": 980166,
+  "page": 57,
+  "prev_budget": null
+ },
+ {
+  "id": "P059",
+  "kan": "民生費",
+  "kou": "社会福祉費",
+  "name": "低所得者福祉",
+  "amount": 512388,
+  "page": 58,
+  "prev_budget": null
+ },
+ {
+  "id": "P060",
+  "kan": "民生費",
+  "kou": "児童福祉費",
+  "name": "こども医療費補助",
+  "amount": 3483192,
+  "page": 61,
+  "prev_budget": null
+ },
+ {
+  "id": "P061",
+  "kan": "衛生費",
+  "kou": "保健衛生費",
+  "name": "妊娠・出産への支援",
+  "amount": 954090,
+  "page": 62,
+  "prev_budget": null
+ },
+ {
+  "id": "P062",
+  "kan": "衛生費",
+  "kou": "保健衛生費",
+  "name": "妊婦・乳幼児健診",
+  "amount": 859747,
+  "page": 63,
+  "prev_budget": null
+ },
+ {
+  "id": "P063",
+  "kan": "民生費",
+  "kou": "児童福祉費",
+  "name": "養護・療育体制の整備",
+  "amount": 25156,
+  "page": 64,
+  "prev_budget": null
+ },
+ {
+  "id": "P064",
+  "kan": "民生費",
+  "kou": "児童福祉費",
+  "name": "児童の虐待防止対策",
+  "amount": 116066,
+  "page": 64,
+  "prev_budget": null
+ },
+ {
+  "id": "P065",
+  "kan": "民生費",
+  "kou": "児童福祉費",
+  "name": "保育士確保対策",
+  "amount": 1041893,
+  "page": 65,
+  "prev_budget": null
+ },
+ {
+  "id": "P066",
+  "kan": "民生費",
+  "kou": "児童福祉費",
+  "name": "保育環境整備",
+  "amount": 1754067,
+  "page": 67,
+  "prev_budget": null
+ },
+ {
+  "id": "P067",
+  "kan": "民生費",
+  "kou": "児童福祉費",
+  "name": "幼児教育・保育の推進",
+  "amount": 5897,
+  "page": 71,
+  "prev_budget": null
+ },
+ {
+  "id": "P068",
+  "kan": "民生費",
+  "kou": "児童福祉費",
+  "name": "私学助成",
+  "amount": 60248,
+  "page": 71,
+  "prev_budget": null
+ },
+ {
+  "id": "P069",
+  "kan": "民生費",
+  "kou": "児童福祉費",
+  "name": "放課後対策等の充実",
+  "amount": 2074323,
+  "page": 72,
+  "prev_budget": null
+ },
+ {
+  "id": "P070",
+  "kan": "民生費",
+  "kou": "児童福祉費",
+  "name": "ひとり親家庭等への支援",
+  "amount": 46768,
+  "page": 75,
+  "prev_budget": null
+ },
+ {
+  "id": "P071",
+  "kan": "民生費",
+  "kou": "児童福祉費",
+  "name": "家庭・地域社会等による子育ての環境づくり",
+  "amount": 327545,
+  "page": 76,
+  "prev_budget": null
+ },
+ {
+  "id": "P072",
+  "kan": "民生費",
+  "kou": "児童福祉費",
+  "name": "青少年の健全な心身の育成と社会性のかん養",
+  "amount": 110056,
+  "page": 78,
+  "prev_budget": null
+ },
+ {
+  "id": "P073",
+  "kan": "教育費",
+  "kou": "小学校費",
+  "name": "小学校整備",
+  "amount": 2516243,
+  "page": 81,
+  "prev_budget": null
+ },
+ {
+  "id": "P074",
+  "kan": "教育費",
+  "kou": "中学校費",
+  "name": "中学校整備",
+  "amount": 720570,
+  "page": 82,
+  "prev_budget": null
+ },
+ {
+  "id": "P075",
+  "kan": "教育費",
+  "kou": "高等学校費",
+  "name": "高等学校整備",
+  "amount": 165600,
+  "page": 82,
+  "prev_budget": null
+ },
+ {
+  "id": "P076",
+  "kan": "教育費",
+  "kou": "特別支援学校費",
+  "name": "特別支援学校整備",
   "amount": 10000,
+  "page": 83,
+  "prev_budget": null
+ },
+ {
+  "id": "P077",
+  "kan": "教育費",
+  "kou": "幼稚園費",
+  "name": "幼稚園整備",
+  "amount": 42200,
+  "page": 83,
+  "prev_budget": null
+ },
+ {
+  "id": "P078",
+  "kan": "教育費",
+  "kou": "教育総務費",
+  "name": "屋内運動場暑さ対策",
+  "amount": 89400,
+  "page": 83,
+  "prev_budget": null
+ },
+ {
+  "id": "P079",
+  "kan": "災害復旧費",
+  "kou": "教育施設災害復旧費",
+  "name": "学校施設災害復旧",
+  "amount": 131193,
+  "page": 84,
+  "prev_budget": null
+ },
+ {
+  "id": "P080",
+  "kan": "教育費",
+  "kou": "幼稚園費",
+  "name": "⑴幼児教育の推進",
+  "amount": 783,
+  "page": 85,
+  "prev_budget": null
+ },
+ {
+  "id": "P081",
+  "kan": "教育費",
+  "kou": "教育総務費",
+  "name": "⑵確かな学力・健やかな体をはぐくむ教育の推進",
+  "amount": 387405,
+  "page": 85,
+  "prev_budget": null
+ },
+ {
+  "id": "P082",
+  "kan": "教育費",
+  "kou": "教育総務費",
+  "name": "⑶豊かな心をはぐくむ教育の推進",
+  "amount": 191,
+  "page": 86,
+  "prev_budget": null
+ },
+ {
+  "id": "P083",
+  "kan": "教育費",
+  "kou": "教育総務費",
+  "name": "⑷広島の特性を踏まえた教育の推進",
+  "amount": 4402,
+  "page": 86,
+  "prev_budget": null
+ },
+ {
+  "id": "P084",
+  "kan": "教育費",
+  "kou": "教育総務費",
+  "name": "⑸特色ある学校づくり",
+  "amount": 726632,
+  "page": 87,
+  "prev_budget": null
+ },
+ {
+  "id": "P085",
+  "kan": "教育費",
+  "kou": "教育総務費",
+  "name": "⑹地域社会を支える人材の育成",
+  "amount": 37178,
+  "page": 89,
+  "prev_budget": null
+ },
+ {
+  "id": "P086",
+  "kan": "教育費",
+  "kou": "保健体育費",
+  "name": "⑺学校給食の提供",
+  "amount": 5426979,
+  "page": 90,
+  "prev_budget": null
+ },
+ {
+  "id": "P087",
+  "kan": "教育費",
+  "kou": "教育総務費",
+  "name": "⑻私学助成",
+  "amount": 73206,
+  "page": 91,
+  "prev_budget": null
+ },
+ {
+  "id": "P088",
+  "kan": "教育費",
+  "kou": "教育総務費",
+  "name": "⑼その他教育の推進",
+  "amount": 40261,
+  "page": 91,
+  "prev_budget": null
+ },
+ {
+  "id": "P089",
+  "kan": "教育費",
+  "kou": "教育総務費",
+  "name": "⑴いじめの未然防止",
+  "amount": 4645,
+  "page": 92,
+  "prev_budget": null
+ },
+ {
+  "id": "P090",
+  "kan": "教育費",
+  "kou": "教育総務費",
+  "name": "⑵認知したいじめへの適切な対応",
+  "amount": 426535,
+  "page": 92,
+  "prev_budget": null
+ },
+ {
+  "id": "P091",
+  "kan": "教育費",
+  "kou": "教育総務費",
+  "name": "⑶教職員の資質向上",
+  "amount": 590,
+  "page": 93,
+  "prev_budget": null
+ },
+ {
+  "id": "P092",
+  "kan": "教育費",
+  "kou": "教育総務費",
+  "name": "不登校等対策の推進",
+  "amount": 117821,
+  "page": 93,
+  "prev_budget": null
+ },
+ {
+  "id": "P093",
+  "kan": "教育費",
+  "kou": "教育総務費",
+  "name": "「ひろしま型チーム学校」の構築",
+  "amount": 110734,
+  "page": 94,
+  "prev_budget": null
+ },
+ {
+  "id": "P094",
+  "kan": "教育費",
+  "kou": "教育総務費",
+  "name": "学校における働き方改革の推進",
+  "amount": 524954,
+  "page": 95,
+  "prev_budget": null
+ },
+ {
+  "id": "P095",
+  "kan": "衛生費",
+  "kou": "環境費",
+  "name": "脱炭素社会の構築",
+  "amount": 2135989,
+  "page": 96,
+  "prev_budget": null
+ },
+ {
+  "id": "P096",
+  "kan": "衛生費",
+  "kou": "環境費",
+  "name": "南工場建替え",
+  "amount": 5829029,
+  "page": 97,
+  "prev_budget": null
+ },
+ {
+  "id": "P097",
+  "kan": "衛生費",
+  "kou": "環境費",
+  "name": "安佐南工場大型ごみ破砕処理施設の長寿命化",
+  "amount": 5900,
+  "page": 98,
+  "prev_budget": null
+ },
+ {
+  "id": "P098",
+  "kan": "衛生費",
+  "kou": "環境費",
+  "name": "ごみのないまちづくり",
+  "amount": 106009,
+  "page": 98,
+  "prev_budget": null
+ },
+ {
+  "id": "P099",
+  "kan": "衛生費",
+  "kou": "環境費",
+  "name": "“ごみ”ニティ活動支援事業",
+  "amount": 16213,
+  "page": 99,
+  "prev_budget": null
+ },
+ {
+  "id": "P100",
+  "kan": "衛生費",
+  "kou": "環境費",
+  "name": "地域主体のごみ出し環境改善への支援",
+  "amount": 1110,
+  "page": 100,
+  "prev_budget": null
+ },
+ {
+  "id": "P101",
+  "kan": "衛生費",
+  "kou": "環境費",
+  "name": "「ふれあい収集」の実施",
+  "amount": 3369,
+  "page": 100,
+  "prev_budget": null
+ },
+ {
+  "id": "P102",
+  "kan": "衛生費",
+  "kou": "環境費",
+  "name": "食品ロス削減キャンペーンの実施",
+  "amount": 18556,
+  "page": 100,
+  "prev_budget": null
+ },
+ {
+  "id": "P103",
+  "kan": "商工費",
+  "kou": "商工費",
+  "name": "ものづくり産業の強化",
+  "amount": 74165,
+  "page": 101,
+  "prev_budget": null
+ },
+ {
+  "id": "P104",
+  "kan": "商工費",
+  "kou": "商工費",
+  "name": "特産品の販路拡大",
+  "amount": 14337,
+  "page": 103,
+  "prev_budget": null
+ },
+ {
+  "id": "P105",
+  "kan": "商工費",
+  "kou": "商工費",
+  "name": "「ローカル経済圏」の構築",
+  "amount": 21997,
+  "page": 104,
+  "prev_budget": null
+ },
+ {
+  "id": "P106",
+  "kan": "商工費",
+  "kou": "商工費",
+  "name": "重慶市友好都市提携40周年記念事業",
+  "amount": 1749,
+  "page": 104,
+  "prev_budget": null
+ },
+ {
+  "id": "P107",
+  "kan": "商工費",
+  "kou": "商工費",
+  "name": "企業等の立地誘導の推進",
+  "amount": 132438,
+  "page": 105,
+  "prev_budget": null
+ },
+ {
+  "id": "P108",
+  "kan": "商工費",
+  "kou": "商工費",
+  "name": "新産業の育成、新事業の創出",
+  "amount": 31736,
+  "page": 105,
+  "prev_budget": null
+ },
+ {
+  "id": "P109",
+  "kan": "商工費",
+  "kou": "商工費",
+  "name": "中小企業金融対策",
+  "amount": 8339000,
+  "page": 107,
+  "prev_budget": null
+ },
+ {
+  "id": "P110",
+  "kan": "商工費",
+  "kou": "商工費",
+  "name": "中山間地域における中小企業の人材確保支援事業",
+  "amount": 92020,
+  "page": 107,
+  "prev_budget": null
+ },
+ {
+  "id": "P111",
+  "kan": "商工費",
+  "kou": "商工費",
+  "name": "個性と魅力ある商店街の振興",
+  "amount": 26496,
+  "page": 108,
+  "prev_budget": null
+ },
+ {
+  "id": "P112",
+  "kan": "商工費",
+  "kou": "商工費",
+  "name": "移住・就労支援事業",
+  "amount": 73450,
+  "page": 109,
+  "prev_budget": null
+ },
+ {
+  "id": "P113",
+  "kan": "商工費",
+  "kou": "商工費",
+  "name": "雇用の推進",
+  "amount": 104692,
+  "page": 110,
+  "prev_budget": null
+ },
+ {
+  "id": "P114",
+  "kan": "商工費",
+  "kou": "商工費",
+  "name": "保育・介護人財サポート事業",
+  "amount": 56177,
+  "page": 113,
+  "prev_budget": null
+ },
+ {
+  "id": "P115",
+  "kan": "商工費",
+  "kou": "商工費",
+  "name": "⑴観光プログラムの開発と推進",
+  "amount": 172572,
+  "page": 114,
+  "prev_budget": null
+ },
+ {
+  "id": "P116",
+  "kan": "商工費",
+  "kou": "商工費",
+  "name": "⑵ビジターズの受入環境づくり",
+  "amount": 18254,
+  "page": 118,
+  "prev_budget": null
+ },
+ {
+  "id": "P117",
+  "kan": "商工費",
+  "kou": "商工費",
+  "name": "⑶ＭＩＣＥの推進",
+  "amount": 119522,
+  "page": 119,
+  "prev_budget": null
+ },
+ {
+  "id": "P118",
+  "kan": "商工費",
+  "kou": "商工費",
+  "name": "⑷広島情報の発信",
+  "amount": 25244,
+  "page": 120,
+  "prev_budget": null
+ },
+ {
+  "id": "P119",
+  "kan": "商工費",
+  "kou": "商工費",
+  "name": "「水の都ひろしま」づくりの推進",
+  "amount": 9394,
+  "page": 121,
+  "prev_budget": null
+ },
+ {
+  "id": "P120",
+  "kan": "土木費",
+  "kou": "公園墓園費",
+  "name": "平和大通りの利活用の推進",
+  "amount": 147300,
+  "page": 122,
+  "prev_budget": null
+ },
+ {
+  "id": "P121",
+  "kan": "農林水産業費",
+  "kou": "農林業費",
+  "name": "魅力ある里山づくり",
+  "amount": 15163,
+  "page": 123,
+  "prev_budget": null
+ },
+ {
+  "id": "P122",
+  "kan": "農林水産業費",
+  "kou": "農林業費",
+  "name": "農業の多様な担い手の育成",
+  "amount": 128711,
+  "page": 123,
+  "prev_budget": null
+ },
+ {
+  "id": "P123",
+  "kan": "農林水産業費",
+  "kou": "農林業費",
+  "name": "農業生産基盤整備",
+  "amount": 1267737,
+  "page": 126,
+  "prev_budget": null
+ },
+ {
+  "id": "P124",
+  "kan": "農林水産業費",
+  "kou": "農林業費",
+  "name": "健全な森林の育成・保全",
+  "amount": 299939,
+  "page": 127,
+  "prev_budget": null
+ },
+ {
+  "id": "P125",
+  "kan": "農林水産業費",
+  "kou": "農林業費",
+  "name": "有害鳥獣対策",
+  "amount": 197919,
+  "page": 127,
+  "prev_budget": null
+ },
+ {
+  "id": "P126",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "26年８月豪雨災害被災地の復興まちづくりの推進",
+  "amount": 1426800,
+  "page": 130,
+  "prev_budget": null
+ },
+ {
+  "id": "P127",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "30年７月豪雨災害被災地の復興まちづくりの推進",
+  "amount": 43100,
+  "page": 131,
+  "prev_budget": null
+ },
+ {
+  "id": "P128",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "計画的な土地利用の推進",
+  "amount": 26576,
+  "page": 131,
+  "prev_budget": null
+ },
+ {
+  "id": "P129",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "景観行政の推進",
+  "amount": 56905,
+  "page": 132,
+  "prev_budget": null
+ },
+ {
+  "id": "P130",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "魅力ある都心づくり推進事業",
+  "amount": 78101,
+  "page": 133,
+  "prev_budget": null
+ },
+ {
+  "id": "P131",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "広島駅周辺地区のまちづくりの推進",
+  "amount": 49223,
+  "page": 134,
+  "prev_budget": null
+ },
+ {
+  "id": "P132",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "新二葉の里地区のまちづくりの推進",
+  "amount": 34440,
+  "page": 135,
+  "prev_budget": null
+ },
+ {
+  "id": "P133",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "基町相生通地区市街地再開発事業の推進",
+  "amount": 4160656,
+  "page": 136,
+  "prev_budget": null
+ },
+ {
+  "id": "P134",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "西広島駅南口西地区市街地再開発事業の推進",
+  "amount": 745770,
+  "page": 136,
+  "prev_budget": null
+ },
+ {
+  "id": "P135",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "新広島八丁堀３番７番地区市街地再開発事業の推進",
+  "amount": 280914,
+  "page": 137,
+  "prev_budget": null
+ },
+ {
+  "id": "P136",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "広島西飛行場跡地の活用",
+  "amount": 284800,
+  "page": 137,
+  "prev_budget": null
+ },
+ {
+  "id": "P137",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "向洋駅周辺青崎土地区画整理",
+  "amount": 113240,
+  "page": 138,
+  "prev_budget": null
+ },
+ {
+  "id": "P138",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "西広島駅北口地区のまちづくりの推進",
+  "amount": 556443,
+  "page": 138,
+  "prev_budget": null
+ },
+ {
+  "id": "P139",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "西風新都の都市づくりの推進",
+  "amount": 922850,
+  "page": 139,
+  "prev_budget": null
+ },
+ {
+  "id": "P140",
+  "kan": "土木費",
+  "kou": "港湾費",
+  "name": "港湾整備",
+  "amount": 836107,
   "page": 140,
-  "prev_budget": 10000,
-  "prev_kessan": 4000,
-  "prev_page": 118,
-  "isSample": true
+  "prev_budget": null
+ },
+ {
+  "id": "P141",
+  "kan": "土木費",
+  "kou": "港湾費",
+  "name": "みなとオアシスにぎわいづくり",
+  "amount": 405,
+  "page": 140,
+  "prev_budget": null
+ },
+ {
+  "id": "P142",
+  "kan": "土木費",
+  "kou": "公園墓園費",
+  "name": "被爆体験の継承・伝承",
+  "amount": 18489,
+  "page": 141,
+  "prev_budget": null
+ },
+ {
+  "id": "P143",
+  "kan": "土木費",
+  "kou": "公園墓園費",
+  "name": "花と緑と音楽の広島づくりの推進",
+  "amount": 33067,
+  "page": 141,
+  "prev_budget": null
+ },
+ {
+  "id": "P144",
+  "kan": "土木費",
+  "kou": "公園墓園費",
+  "name": "公園緑地等整備",
+  "amount": 837250,
+  "page": 143,
+  "prev_budget": null
+ },
+ {
+  "id": "P145",
+  "kan": "土木費",
+  "kou": "公園墓園費",
+  "name": "インクルーシブな公園づくりの推進",
+  "amount": 4893,
+  "page": 145,
+  "prev_budget": null
+ },
+ {
+  "id": "P146",
+  "kan": "土木費",
+  "kou": "公園墓園費",
+  "name": "公園照明のＬＥＤ化",
+  "amount": 438402,
+  "page": 145,
+  "prev_budget": null
+ },
+ {
+  "id": "P147",
+  "kan": "土木費",
+  "kou": "公園墓園費",
+  "name": "ファミリープールエリアの再整備",
+  "amount": 23200,
+  "page": 145,
+  "prev_budget": null
+ },
+ {
+  "id": "P148",
+  "kan": "土木費",
+  "kou": "公園墓園費",
+  "name": "広島広域公園整備",
+  "amount": 72200,
+  "page": 146,
+  "prev_budget": null
+ },
+ {
+  "id": "P149",
+  "kan": "土木費",
+  "kou": "公園墓園費",
+  "name": "安佐動物公園整備",
+  "amount": 99000,
+  "page": 146,
+  "prev_budget": null
+ },
+ {
+  "id": "P150",
+  "kan": "土木費",
+  "kou": "住宅費",
+  "name": "基町第１７アパートの更新",
+  "amount": 4553569,
+  "page": 147,
+  "prev_budget": null
+ },
+ {
+  "id": "P151",
+  "kan": "土木費",
+  "kou": "住宅費",
+  "name": "基町地区の活性化",
+  "amount": 1016,
+  "page": 147,
+  "prev_budget": null
+ },
+ {
+  "id": "P152",
+  "kan": "土木費",
+  "kou": "住宅費",
+  "name": "住宅団地における住替え促進事業",
+  "amount": 3640,
+  "page": 148,
+  "prev_budget": null
+ },
+ {
+  "id": "P153",
+  "kan": "土木費",
+  "kou": "住宅費",
+  "name": "民間建築物の耐震化の促進",
+  "amount": 57049,
+  "page": 149,
+  "prev_budget": null
+ },
+ {
+  "id": "P154",
+  "kan": "土木費",
+  "kou": "住宅費",
+  "name": "老朽空き家対策の推進",
+  "amount": 12880,
+  "page": 150,
+  "prev_budget": null
+ },
+ {
+  "id": "P155",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "建築基準法上の道路情報のオンライン公開",
+  "amount": 8741,
+  "page": 150,
+  "prev_budget": null
+ },
+ {
+  "id": "P156",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "公共交通の機能強化と利用促進",
+  "amount": 1429787,
+  "page": 151,
+  "prev_budget": null
+ },
+ {
+  "id": "P157",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "広島高速交通株式会社の経営改善",
+  "amount": 15500000,
+  "page": 156,
+  "prev_budget": null
+ },
+ {
+  "id": "P158",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "アストラムラインにおける障害者の利便性向上の推進",
+  "amount": 20420,
+  "page": 156,
+  "prev_budget": null
+ },
+ {
+  "id": "P159",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "新交通西風新都線整備の推進",
+  "amount": 80633,
+  "page": 157,
+  "prev_budget": null
+ },
+ {
+  "id": "P160",
+  "kan": "土木費",
+  "kou": "道路橋りょう費",
+  "name": "広島高速道路の整備",
+  "amount": 2768730,
+  "page": 159,
+  "prev_budget": null
+ },
+ {
+  "id": "P161",
+  "kan": "土木費",
+  "kou": "道路橋りょう費",
+  "name": "高陽地区へのスマートインターチェンジの設置",
+  "amount": 67345,
+  "page": 160,
+  "prev_budget": null
+ },
+ {
+  "id": "P162",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "街路整備",
+  "amount": 2765116,
+  "page": 161,
+  "prev_budget": null
+ },
+ {
+  "id": "P163",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "東部地区連続立体交差事業",
+  "amount": 3045250,
+  "page": 162,
+  "prev_budget": null
+ },
+ {
+  "id": "P164",
+  "kan": "土木費",
+  "kou": "都市計画費",
+  "name": "広島駅南口広場の再整備等",
+  "amount": 6174148,
+  "page": 162,
+  "prev_budget": null
+ },
+ {
+  "id": "P165",
+  "kan": "土木費",
+  "kou": "道路橋りょう費",
+  "name": "道路・橋りょう整備",
+  "amount": 21766464,
+  "page": 163,
+  "prev_budget": null
+ },
+ {
+  "id": "P166",
+  "kan": "土木費",
+  "kou": "道路橋りょう費",
+  "name": "西平和大橋歩道橋の整備",
+  "amount": 12110,
+  "page": 167,
+  "prev_budget": null
+ },
+ {
+  "id": "P167",
+  "kan": "土木費",
+  "kou": "道路橋りょう費",
+  "name": "自転車都市づくりの推進",
+  "amount": 164011,
+  "page": 168,
+  "prev_budget": null
+ },
+ {
+  "id": "P168",
+  "kan": "土木費",
+  "kou": "道路橋りょう費",
+  "name": "ウォーカブルな人中心の道路空間の形成",
+  "amount": 202600,
+  "page": 169,
+  "prev_budget": null
+ },
+ {
+  "id": "P169",
+  "kan": "土木費",
+  "kou": "道路橋りょう費",
+  "name": "京橋の復元",
+  "amount": 448160,
+  "page": 169,
+  "prev_budget": null
+ },
+ {
+  "id": "P170",
+  "kan": "土木費",
+  "kou": "河川費",
+  "name": "河川整備",
+  "amount": 919890,
+  "page": 170,
+  "prev_budget": null
+ },
+ {
+  "id": "P171",
+  "kan": "土木費",
+  "kou": "河川費",
+  "name": "土砂災害防止対策",
+  "amount": 989,
+  "page": 170,
+  "prev_budget": null
+ },
+ {
+  "id": "P172",
+  "kan": "土木費",
+  "kou": "河川費",
+  "name": "急傾斜地崩壊防止対策",
+  "amount": 921333,
+  "page": 171,
+  "prev_budget": null
+ },
+ {
+  "id": "P173",
+  "kan": "消防費",
+  "kou": "消防費",
+  "name": "消防団活動支援アプリの導入",
+  "amount": 4426,
+  "page": 175,
+  "prev_budget": null
+ },
+ {
+  "id": "P174",
+  "kan": "消防費",
+  "kou": "消防費",
+  "name": "消防車両等の整備",
+  "amount": 684438,
+  "page": 175,
+  "prev_budget": null
+ },
+ {
+  "id": "P175",
+  "kan": "消防費",
+  "kou": "消防費",
+  "name": "消防庁舎の整備",
+  "amount": 143056,
+  "page": 176,
+  "prev_budget": null
  }
 ]

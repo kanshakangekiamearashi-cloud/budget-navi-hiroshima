@@ -53,3 +53,11 @@ The upstream project (`komoro-budget`) acknowledged the following prior budget
 visualization projects as inspiration: 政府予算ビュー, まるわかり 佐久市予算,
 文京区の予算まるごと可視化サイト, and 予算ビュー＠福岡県.
 
+
+## 4. Hiroshima City Edition (this fork)
+
+- `data/` in this fork is derived from public documents of Hiroshima City
+  (FY2026 initial budget materials) and statistics published by the Ministry
+  of Internal Affairs and Communications (総務省), with sources listed in
+  `site.config.json`. It is not covered by the MIT License above.
+- This is an unofficial site operated by まつき, not by Hiroshima City.
